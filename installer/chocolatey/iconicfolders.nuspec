@@ -5,7 +5,8 @@
     <version>@VERSION@</version>
     <title>IconicFolders</title>
     <authors>Benco</authors>
-    <iconUrl>https://raw.githubusercontent.com/LeBenco/IconicFolders/v@VERSION@/assets/icon.png</iconUrl>
+    <copyright>Copyright (c) 2026 Benco</copyright>
+    <iconUrl>https://cdn.jsdelivr.net/gh/LeBenco/IconicFolders@ff3ebfed3ff90eb5a9ac93d2d59bc7fe64254f10/assets/icon.png</iconUrl>
     <projectUrl>https://github.com/LeBenco/IconicFolders</projectUrl>
     <packageSourceUrl>https://github.com/LeBenco/IconicFolders/tree/main/installer/chocolatey</packageSourceUrl>
     <projectSourceUrl>https://github.com/LeBenco/IconicFolders</projectSourceUrl>
