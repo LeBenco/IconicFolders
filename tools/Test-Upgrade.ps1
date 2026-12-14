@@ -49,11 +49,11 @@ $installed=$false
 try {
  Invoke-Setup;$installed=$true;Assert-Payload
  Write-Output 'PASS fresh installation in an isolated registry namespace'
- # Reproduce an existing beta.1 deployment with the actual previous binaries.
- $previous=Join-Path $root 'dist\IconicFolders-1.1.0-beta.1-x64-Setup.exe'
+ # Reproduce the previous stable deployment with its actual binaries.
+ $previous=Join-Path $root 'dist\IconicFolders-1.1.0-x64-Setup.exe'
  if(Test-Path -LiteralPath $previous){
   $legacy=Join-Path $testRoot 'legacy'
-  & 'C:\Program Files\7-Zip\7z.exe' x $previous "-o$legacy" -y IconicFolders.exe IconicFoldersShell.dll | Out-Null
+  & 'C:\Program Files\7-Zip\7z.exe' e -r $previous "-o$legacy" -y IconicFolders.exe IconicFoldersShell.dll | Out-Null
   if($LASTEXITCODE){throw 'Previous installer extraction failed.'}
   Copy-Item -LiteralPath "$legacy\IconicFolders.exe","$legacy\IconicFoldersShell.dll" -Destination $target -Force
  }

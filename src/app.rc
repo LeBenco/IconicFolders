@@ -128,8 +128,8 @@ BEGIN
 END
 LANGUAGE LANG_NEUTRAL, SUBLANG_NEUTRAL
 1 VERSIONINFO
-FILEVERSION 1,1,0,4
-PRODUCTVERSION 1,1,0,4
+FILEVERSION 1,1,1,0
+PRODUCTVERSION 1,1,1,0
 FILETYPE VFT_APP
 BEGIN
  BLOCK "StringFileInfo"
@@ -138,9 +138,9 @@ BEGIN
   BEGIN
    VALUE "CompanyName", "IconicFolders"
    VALUE "FileDescription", "IconicFolders"
-   VALUE "FileVersion", "1.1.0"
+   VALUE "FileVersion", "1.1.1"
    VALUE "ProductName", "IconicFolders"
-   VALUE "ProductVersion", "1.1.0"
+   VALUE "ProductVersion", "1.1.1"
    VALUE "LegalCopyright", "Copyright (C) 2026 Benco"
   END
  END

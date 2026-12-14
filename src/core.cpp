@@ -316,7 +316,7 @@ void apply(const fs::path& input,const IconData& data,Mode mode,bool overwriteAp
         else if(mode==Mode::Copy) { THROW_IF_WIN32_BOOL_FALSE(SetFileAttributesW(iconPath.c_str(),oldIcon.attributes|FILE_ATTRIBUTE_HIDDEN)); changedIcon=true; }
         unchanged(iniPath,oldIni);
         replace(iniPath,updated,(oldIni.exists?oldIni.attributes:0)|FILE_ATTRIBUTE_HIDDEN|FILE_ATTRIBUTE_SYSTEM); changedIni=true;
-        THROW_IF_WIN32_BOOL_FALSE(SetFileAttributesW(folder.c_str(),folderAttrs|FILE_ATTRIBUTE_READONLY|FILE_ATTRIBUTE_SYSTEM));
+        THROW_IF_WIN32_BOOL_FALSE(SetFileAttributesW(folder.c_str(),folderAttrs|FILE_ATTRIBUTE_READONLY));
         if(removeOld) { regular(old.source); THROW_IF_WIN32_BOOL_FALSE(SetFileAttributesW(old.source.c_str(),retired.attributes&~FILE_ATTRIBUTE_READONLY));if(!DeleteFileW(old.source.c_str())){DWORD error=GetLastError();SetFileAttributesW(old.source.c_str(),retired.attributes);THROW_WIN32(error);}changedRetired=true; }
     } catch (...) {
         auto failure=std::current_exception();

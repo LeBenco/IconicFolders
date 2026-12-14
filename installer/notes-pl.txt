@@ -1,9 +1,3 @@
-1.1.0
+1.1.1
 
-- Wybór obrazu, ikony, innego folderu lub ikon osadzonych.
-- Konwersja obrazów i zapisywanie dodanych źródeł ikon.
-- Instalacja dla bieżącego użytkownika lub wszystkich użytkowników.
-- Aktualizacja załadowanego rozszerzenia powłoki.
-- Poprawione opcjonalne ponowne uruchamianie Eksploratora.
-- Wyłączanie integracji po pięciu wczesnych awariach Eksploratora.
-- Zwarty układ z większym podglądem wybranej ikony.
+- Zmiana ikony folderu dodaje teraz tylko atrybut „Tylko do odczytu”. Istniejące atrybuty, w tym atrybut systemowy, są zachowywane.

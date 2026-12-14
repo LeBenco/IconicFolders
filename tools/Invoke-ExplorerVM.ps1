@@ -25,7 +25,7 @@ Copy-Item -LiteralPath (Join-Path $TransportProject 'tests\regression\common\Pro
 Copy-Item -LiteralPath (Join-Path $TransportProject 'build\debug\FileSpacer.exe') -Destination (Join-Path $package 'build\debug')
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Test-ExplorerVM.ps1') -Destination (Join-Path $package 'tests\regression\Run-Regression.ps1')
 Copy-Item -LiteralPath (Join-Path $project 'dist\IconicFolders-1.0.1-x64-Setup.exe') -Destination (Join-Path $package 'payload\previous-Setup.exe')
-if(!$CurrentInstaller){$CurrentInstaller=Join-Path $project 'dist\IconicFolders-1.1.0-x64-Setup.exe'}
+if(!$CurrentInstaller){$CurrentInstaller=Join-Path $project 'dist\IconicFolders-1.1.1-x64-Setup.exe'}
 Copy-Item -LiteralPath $CurrentInstaller -Destination (Join-Path $package 'payload\current-Setup.exe')
 # Use the helper shipped in the tested installer, never a different local build.
 & 'C:\Program Files\7-Zip\7z.exe' e -r -y ('-o'+(Join-Path $package 'payload')) $CurrentInstaller IconicFolders.exe | Out-Null

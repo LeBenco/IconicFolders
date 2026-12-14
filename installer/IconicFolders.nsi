@@ -12,7 +12,7 @@ Unicode True
  !define REGISTRY_PREFIX ""
 !endif
 !ifndef SETUP_OUTPUT
- !define SETUP_OUTPUT "..\dist\IconicFolders-1.1.0-x64-Setup.exe"
+ !define SETUP_OUTPUT "..\dist\IconicFolders-1.1.1-x64-Setup.exe"
 !endif
 !ifndef SETUP_MUTEX
  !define SETUP_MUTEX "Global\IconicFolders.Setup"
@@ -22,7 +22,7 @@ Unicode True
 !define RUNONCE "${REGISTRY_PREFIX}Software\Microsoft\Windows\CurrentVersion\RunOnce"
 !define UNINSTALL "${REGISTRY_PREFIX}Software\Microsoft\Windows\CurrentVersion\Uninstall\IconicFolders"
 !define CLSID "{75F4D684-8623-4CE1-B3B2-464EF177FDDE}"
-!define PRODUCT_VERSION "1.1.0"
+!define PRODUCT_VERSION "1.1.1"
 !define EXIT_SCOPE 4
 !define EXIT_FILES 5
 !define EXIT_REGISTRY 6
@@ -38,7 +38,7 @@ ManifestDPIAware True
 ManifestSupportedOS Win10
 ShowInstDetails show
 ShowUninstDetails show
-VIProductVersion "1.1.0.4"
+VIProductVersion "1.1.1.0"
 VIAddVersionKey /LANG=1033 "ProductName" "IconicFolders"
 VIAddVersionKey /LANG=1033 "FileDescription" "IconicFolders installer"
 VIAddVersionKey /LANG=1033 "FileVersion" "${PRODUCT_VERSION}"

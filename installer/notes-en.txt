@@ -1,9 +1,3 @@
-1.1.0
+1.1.1
 
-- Choose an image, an icon, another folder or embedded icons.
-- Convert images and remember added icon sources.
-- Install for the current user or all users.
-- Update while the shell extension is loaded.
-- Corrected optional Explorer restart.
-- Disable Explorer integration after five early abnormal exits.
-- Compact layout with a larger selection preview.
+- Changing a folder icon now adds only the read-only attribute. Existing attributes, including the system attribute, are preserved.

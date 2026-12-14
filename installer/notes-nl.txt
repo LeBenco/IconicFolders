@@ -1,9 +1,3 @@
-1.1.0
+1.1.1
 
-- Kies een afbeelding, pictogram, andere map of ingesloten pictogrammen.
-- Converteer afbeeldingen en onthoud toegevoegde bronnen.
-- Installeer voor de huidige gebruiker of alle gebruikers.
-- Werk een geladen shell-extensie bij.
-- Verbeterd optioneel opnieuw starten van Verkenner.
-- Schakel integratie uit na vijf vroege abnormale afsluitingen.
-- Compacte indeling met een groter selectievoorbeeld.
+- Bij het wijzigen van een mappictogram wordt alleen het kenmerk Alleen-lezen toegevoegd. Bestaande kenmerken, waaronder het systeemkenmerk, blijven behouden.
